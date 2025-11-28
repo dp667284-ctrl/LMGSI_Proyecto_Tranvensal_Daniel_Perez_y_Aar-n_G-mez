@@ -1,0 +1,1156 @@
+/* iNDEX */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+    padding-top: 120px;
+}
+
+/* HEADER */
+.header {
+    background: #1d3557;
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.titulo-principal {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+.navegacion {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.menu-link:hover {
+    background: #e63946;
+}
+
+/* CONTENIDO PRINCIPAL */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HERO */
+.hero {
+    background: #1d3557;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.hero-titulo {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero-texto {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* FEATURES */
+.features {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.features-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+.feature-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    border-left: 4px solid #e63946;
+}
+
+.feature-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+
+/* GALERIA */
+.gallery-preview, .additional-gallery {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.section-titulo {
+    text-align: center;
+    color: #1d3557;
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e63946;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-desc {
+    padding: 12px;
+    text-align: center;
+    background: #1d3557;
+    color: white;
+    font-weight: bold;
+}
+
+/* PROCESS */
+.process {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.process-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.step {
+    text-align: center;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.step-number {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: #e63946;
+    color: white;
+    border-radius: 50%;
+    line-height: 40px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.step h3 {
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+.quote {
+    text-align: center;
+    font-style: italic;
+    font-size: 18px;
+    color: #1d3557;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-left: 4px solid #e63946;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* TIPOS DE MOTOS */
+.motorbike-types {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.types-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+.type-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    border-top: 4px solid #e63946;
+}
+
+.type-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.type-card h3 {
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.texto-footer {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.footer-info {
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+/* GALERÍA DE FOTOS */
+.galeria-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.galeria-titulo {
+    text-align: center;
+    color: #1d3557;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e63946;
+}
+
+.categoria-motos {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.categoria-titulo {
+    color: #e63946;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    text-align: center;
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #1d3557;
+}
+
+.galeria-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.galeria-item {
+    width: 45%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.galeria-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.galeria-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.img-desc {
+    padding: 15px;
+    text-align: center;
+    background: #1d3557;
+    color: white;
+    font-weight: 500;
+}
+/* SOBRE NOSALTRES */
+.sobre-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.sobre-titulo {
+    text-align: center;
+    color: #1d3557;
+    font-size: 32px;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e63946;
+}
+
+.sobre-content {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    line-height: 1.8;
+}
+
+.sobre-texto {
+    font-size: 18px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.motivo-titulo {
+    color: #e63946;
+    font-size: 24px;
+    margin: 30px 0 20px 0;
+    text-align: center;
+}
+
+.lista-motivos {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+    border-left: 4px solid #1d3557;
+}
+
+.motivo-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    font-size: 16px;
+}
+
+.motivo-icono {
+    font-size: 20px;
+    margin-right: 15px;
+    color: #e63946;
+}
+
+.motivo-texto {
+    font-weight: 500;
+}
+
+.equipo-botones {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.boton-cv {
+    background: #1d3557;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: 2px solid #1d3557;
+    text-align: center;
+    min-width: 180px;
+}
+
+.boton-cv:hover {
+    background: #e63946;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+    border-color: #e63946;
+}
+
+/* cv dani */
+.cv-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.cv-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #e63946;
+}
+
+.cv-nombre {
+    color: #1d3557;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cv-puesto {
+    color: #e63946;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.cv-seccion {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cv-titulo {
+    color: #1d3557;
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.sobre-mi {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* TABLAS */
+.tabla-container {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.tabla-cv {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.tabla-cv caption {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 15px;
+    text-align: left;
+    padding: 10px 0;
+}
+
+.tabla-cv thead {
+    background: #1d3557;
+    color: white;
+}
+
+.tabla-cv th,
+.tabla-cv td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.tabla-cv th {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.tabla-cv tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.tabla-cv tbody tr:hover {
+    background: #e9ecef;
+}
+
+.estado-finalizada {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.estado-cursant {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.estado-proceso {
+    color: #17a2b8;
+    font-weight: bold;
+}
+
+/* FORMULARIO ESTILOS */
+.formulario-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.formulario-titulo {
+    text-align: center;
+    color: #1d3557;
+    font-size: 32px;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e63946;
+}
+
+.formulario-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1d3557;
+    font-size: 16px;
+}
+
+.form-group label.required::after {
+    content: " *";
+    color: #e63946;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"],
+.form-group input[type="tel"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1d3557;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(29, 53, 87, 0.1);
+}
+
+/* CHECKBOX Y RADIO BUTTONS */
+.checkbox-group,
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-item,
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox-item input[type="checkbox"],
+.radio-item input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.checkbox-item label,
+.radio-item label {
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* TEXTAREA */
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+/* BOTÓN ENVIAR */
+.boton-enviar {
+    display: block;
+    width: 100%;
+    background: #1d3557;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+}
+
+.boton-enviar:hover {
+    background: #e63946;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+}
+
+/* GRUPOS ESPECIALES */
+.tipo-moto-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.presupuesto-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.presupuesto-input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.presupuesto-moneda {
+    color: #666;
+    font-size: 14px;
+}
+
+/* VALIDACIÓN */
+.form-group input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #e63946;
+    background: #ffe6e6;
+}
+
+.form-group input:valid:not(:focus):not(:placeholder-shown) {
+    border-color: #28a745;
+    background: #f0fff4;
+}
+
+/* PÁGINA DE CONFIRMACIÓN */
+.confirmacion-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.confirmacion-content {
+    background: white;
+    padding: 50px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 3px solid #e63946;
+}
+
+.confirmacion-icono {
+    font-size: 80px;
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+.confirmacion-titulo {
+    color: #1d3557;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.confirmacion-texto {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.boton-volver {
+    display: inline-block;
+    background: #1d3557;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: 2px solid #1d3557;
+}
+
+.boton-volver:hover {
+    background: #e63946;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+    border-color: #e63946;
+}
+
+.detalles-envio {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    border-left: 4px solid #28a745;
+}
+
+.detalles-envio h3 {
+    color: #1d3557;
+    margin-bottom: 15px;
+}
+
+.detalles-lista {
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.detalles-lista li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.detalles-lista li:before {
+    content: "✓";
+    color: #28a745;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.menu-link:hover {
+    background-color: #34495e;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.main-content {
+    padding: 2rem 0;
+    background-color: white;
+}
+
+.seccion {
+    margin: 2rem 0;
+    padding: 0 1rem;
+}
+
+.seccion-titulo {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 0.5rem;
+}
+
+/* ===== GRID DE MOTOS ===== */
+.motos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.moto-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.moto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.moto-imagenes {
+    height: 200px;
+    overflow: hidden;
+}
+
+.moto-imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.moto-card:hover .moto-imagen {
+    transform: scale(1.05);
+}
+
+.moto-info {
+    padding: 1.5rem;
+}
+
+.moto-nombre {
+    color: #2c3e50;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.moto-descripcion {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.boton-detalles {
+    display: inline-block;
+    background-color: #e74c3c;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.boton-detalles:hover {
+    background-color: #c0392b;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+.texto-footer {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-info {
+    color: #bdc3c7;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .titulo-principal {
+        font-size: 1.5rem;
+    }
+    
+    .seccion-titulo {
+        font-size: 1.5rem;
+    }
+    
+    .motos-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .moto-info {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 10px;
+    }
+    
+    .titulo-principal {
+        font-size: 1.3rem;
+    }
+    
+    .seccion {
+        padding: 0 0.5rem;
+    }
+    
+    .seccion-titulo {
+        font-size: 1.3rem;
+    }
+    
+    .moto-imagenes {
+        height: 180px;
+    }
+}
+
+/* ===== MEJORAS DE ACCESIBILIDAD ===== */
+.menu-link:focus,
+.boton-detalles:focus {
+    outline: 2px solid #e74c3c;
+    outline-offset: 2px;
+}
+
+/* ===== ESTILOS CONSISTENTES ===== */
+h1, h2, h3 {
+    font-weight: normal;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== ESTILOS PARA EQUIPAMIENTO ===== */
+
+.equipament-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.equipament-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.equipament-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.equipament-imagen {
+    height: 250px;
+    overflow: hidden;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.equipament-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.equipament-card:hover .equipament-img {
+    transform: scale(1.05);
+}
+
+.equipament-info {
+    padding: 1.5rem;
+}
+
+.equipament-nombre {
+    color: #2c3e50;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.equipament-descripcion {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* Asegurar que los botones tengan el mismo estilo */
+.boton-detalles {
+    display: inline-block;
+    background-color: #e74c3c;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.boton-detalles:hover {
+    background-color: #c0392b;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(231, 76, 60, 0.3);
+}
+
+/* Responsive para equipamiento */
+@media (max-width: 768px) {
+    .equipament-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .equipament-imagen {
+        height: 200px;
+    }
+    
+    .equipament-info {
+        padding: 1rem;
+    }
+    
+    .equipament-nombre {
+        font-size: 1.1rem;
+    }
+}

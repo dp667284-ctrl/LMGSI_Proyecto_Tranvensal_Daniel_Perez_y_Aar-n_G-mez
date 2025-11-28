@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulari de Contacte - La teva Moto Ideal</title>
+    <link rel="icon" href="Imatges/icono_moto.jpg" type="image/jpg">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="titulo-principal">La teva Moto Ideal</h1>
+        <nav class="navegacion">
+            <ul class="menu">
+                <li class="menu-item"><a href="index.html" class="menu-link">Inici</a></li>
+                <li class="menu-item"><a href="les_millors_motos_del_mercat.html" class="menu-link">Les Millors Motos del Mercat</a></li>
+                <li class="menu-item"><a href="equipament_de_referencia.html" class="menu-link">Equipament de Referencia</a></li>
+                <li class="menu-item"><a href="galeria_de_fotos.html" class="menu-link">Galeria de Fotos</a></li>
+                <li class="menu-item"><a href="sobre_nosaltres.html" class="menu-link">Sobre Nosaltres</a></li>
+                <li class="menu-item"><a href="formulari_contacte.html" class="menu-link">Formulari de Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="formulario-container">
+        <h2 class="formulario-titulo">Trobem la Teva Moto Ideal</h2>
+        
+        <div class="formulario-content">
+            <form id="contactForm">
+                <!-- INFORMACIÓN PERSONAL -->
+                <div class="form-section">
+                    <h3 style="color: #1d3557; margin-bottom: 20px;">📝 Informació Personal</h3>
+                    
+                    <div class="form-group">
+                        <label for="nom" class="required">Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="El teu nom i cognoms" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="required">Correu electrònic</label>
+                        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefon" class="required">Telèfon de contacte</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="666 666 666" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edad" class="required">Edat</label>
+                        <input type="number" id="edad" name="edad" min="16" max="80" placeholder="La teva edat" required>
+                    </div>
+                </div>
+
+                <!-- PREFERENCIAS DE MOTO -->
+                <div class="form-section">
+                    <h3 style="color: #1d3557; margin-bottom: 20px;">🏍️ Preferències de Moto</h3>
+                    
+                    <div class="form-group">
+                        <label for="experiencia" class="required">Experiència amb motos</label>
+                        <select id="experiencia" name="experiencia" required>
+                            <option value="">Selecciona la teva experiència</option>
+                            <option value="principiant">Principiant (0-1 any)</option>
+                            <option value="intermitja">Intermitja (1-3 anys)</option>
+                            <option value="experimentat">Experimentat (+3 anys)</option>
+                            <option value="expert">Expert (+5 anys)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="required">Tipus de moto d'interès</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tipo1" name="tipo_moto" value="urbana" checked>
+                                <label for="tipo1">🏙️ Urbana/Scooter</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tipo2" name="tipo_moto" value="deportiva">
+                                <label for="tipo2">🏍️ Esportiva</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tipo3" name="tipo_moto" value="carretera">
+                                <label for="tipo3">🛣️ Carretera/Turisme</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tipo4" name="tipo_moto" value="montanya">
+                                <label for="tipo4">⛰️ Tot Terreny/Muntanya</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="tipo5" name="tipo_moto" value="custom">
+                                <label for="tipo5">🌟 Custom/Cruiser</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="required">Ús principal de la moto</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="uso1" name="uso_principal" value="ciutat" checked>
+                                <label for="uso1">🚗 Desplaçaments ciutat</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="uso2" name="uso_principal" value="treball">
+                                <label for="uso2">💼 Anar a treballar</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="uso3" name="uso_principal" value="viatges">
+                                <label for="uso3">✈️ Viatges i excursions</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="uso4" name="uso_principal" value="oci">
+                                <label for="uso4">🎯 Ús ocasional i oci</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRESUPUESTO Y DETALLES -->
+                <div class="form-section">
+                    <h3 style="color: #1d3557; margin-bottom: 20px;">💰 Pressupost i Detalls</h3>
+                    
+                    <div class="form-group">
+                        <label for="presupuesto" class="required">Pressupost aproximat</label>
+                        <div class="presupuesto-group">
+                            <div class="presupuesto-input">
+                                <input type="number" id="presupuesto" name="presupuesto" placeholder="Ex: 5000" required>
+                            </div>
+                            <span class="presupuesto-moneda">€</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="combustible" class="required">Preferència de combustible</label>
+                        <select id="combustible" name="combustible" required>
+                            <option value="">Selecciona preferència</option>
+                            <option value="gasolina">⛽ Gasolina</option>
+                            <option value="electric">⚡ Elèctrica</option>
+                            <option value="hibrida">🔋 Híbrida</option>
+                            <option value="indiferent">💨 Indiferent</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="marcas" class="required">Marques preferides</label>
+                        <select id="marcas" name="marcas" required>
+                            <option value="">Selecciona marques</option>
+                            <option value="honda">Honda</option>
+                            <option value="yamaha">Yamaha</option>
+                            <option value="kawasaki">Kawasaki</option>
+                            <option value="suzuki">Suzuki</option>
+                            <option value="bmw">BMW</option>
+                            <option value="ducati">Ducati</option>
+                            <option value="indiferent">Cap preferència</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- MENSAJE ADICIONAL -->
+                <div class="form-section">
+                    <h3 style="color: #1d3557; margin-bottom: 20px;">💬 Informació Addicional</h3>
+                    
+                    <div class="form-group">
+                        <label for="missatge" class="required">Necessitats específiques</label>
+                        <textarea id="missatge" name="missatge" placeholder="Explica'ns les teves necessitats específiques, quins accessoris t'interessen, si tens carnet específic, etc..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cuando">Quan vols la moto?</label>
+                        <select id="cuando" name="cuando">
+                            <option value="">Sense preferència</option>
+                            <option value="urgent">⚡ El més aviat possible</option>
+                            <option value="1mes">📅 En el proper mes</option>
+                            <option value="3mesos">🗓️ En els propers 3 mesos</option>
+                            <option value="6mesos">📆 En els propers 6 mesos</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- BOTÓN ENVIAR -->
+                <a href="formulari_enviat.html" class="boton-enviar">
+                    🏍️ Enviar Sol·licitud
+                </a>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <h5 class="texto-footer">Comença ara la teva aventura sobre dues rodes!</h5>
+        <p class="footer-info">© 2025 La teva Moto Ideal - Tots els drets reservats</p>
+    </footer>
+</body>
+
+</html>
